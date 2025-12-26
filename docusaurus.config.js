@@ -10,7 +10,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Faraday',
+  title: 'Re-productive',
   tagline: 'Физика пәні бойынша ЖИ арқылы тапсырма құрастыру әдістемесі және дайын тапсырмалар базасы',
   favicon: 'img/favicon.ico',
 
@@ -20,15 +20,14 @@ const config = {
   },
 
   // Set the production url of your site here
-  url: 'https://your-docusaurus-site.example.com',
+  url: 'https://re-productive.web.app',
   // Set the /<baseUrl>/ pathname under which your site is served
-  // For GitHub pages deployment, it is often '/<projectName>/'
+  // For Firebase hosting deployment
   baseUrl: '/',
 
-  // GitHub pages deployment config.
-  // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'dauletra', // Usually your GitHub org/user name.
-  projectName: 'reproductive-physics', // Usually your repo name.
+  // Project config
+  organizationName: 'dauletra',
+  projectName: 'reproductive-physics',
 
   onBrokenLinks: 'throw',
 
@@ -36,8 +35,8 @@ const config = {
   // useful metadata like html lang. For example, if your site is Chinese, you
   // may want to replace "en" with "zh-Hans".
   i18n: {
-    defaultLocale: 'ru',
-    locales: ['ru'],
+    defaultLocale: 'kk',
+    locales: ['kk'],
   },
 
   themes: [
@@ -45,9 +44,9 @@ const config = {
         '@easyops-cn/docusaurus-search-local',
         {
           hashed: true,
-          language: ['ru', 'en'],
+          language: ['en'],
           indexDocs: true,
-          indexBlog: true,
+          indexBlog: false,
           indexPages: false,
           docsRouteBasePath: '/docs',
         }
@@ -81,9 +80,9 @@ const config = {
         respectPrefersColorScheme: false,
       },
       navbar: {
-        title: 'Макс Планк',
+        title: 'Re-productive',
         logo: {
-          alt: 'Faraday Logo',
+          alt: 'Re-productive Logo',
           src: 'img/logo.svg',
         },
         items: [
@@ -116,74 +115,64 @@ const config = {
             label: 'Әдістеме',
           },
           {
-            type: 'docSidebar',
-            sidebarId: 'documentsSidebar',
-            position: 'left',
-            label: 'Құжаттар'
-          },
-          {
             to: 'https://instagram.com/daulet.fa',
             label: 'Instagram',
             position: 'right'
           }
         ],
       },
-      docs: {
-        showLastUpdateTime: true,
-        showLastUpdateAuthor: false,
-      },
       footer: {
         style: 'dark',
         links: [
           {
-            title: 'Ережелер',
+            title: 'Тапсырмалар',
             items: [
               {
-                label: 'Пайдалану шарттары',
-                to: '/docs/intro',
+                label: 'Интерактивті жаттығулар',
+                to: '/docs/prepared-tasks/interactive',
               },
               {
-                label: 'Авторлық құқық',
-                to: '/docs/intro',
+                label: 'Функционалдық тапсырмалар',
+                to: '/docs/prepared-tasks/functional',
+              },
+              {
+                label: 'Шығармашылық тапсырмалар',
+                to: '/docs/prepared-tasks/creative',
               },
             ],
           },
           {
-            title: 'Кері байланыс',
+            title: 'Әдістеме',
+            items: [
+              {
+                label: 'Репродуктивті әдістер',
+                to: '/docs/metodology/reproductive',
+              },
+              {
+                label: 'Өндірістік әдістер',
+                to: '/docs/metodology/productive',
+              },
+              {
+                label: 'Қосымша материалдар',
+                to: '/docs/metodology/miscellaneous',
+              },
+            ],
+          },
+          {
+            title: 'Байланыс',
             items: [
               {
                 label: 'Instagram',
-                href: 'https://stackoverflow.com/questions/tagged/docusaurus',
+                href: 'https://instagram.com/daulet.fa',
               },
               {
-                label: 'Telegram',
-                href: 'https://discordapp.com/invite/docusaurus',
-              },
-              {
-                label: 'Youtube',
-                href: 'https://x.com/docusaurus',
-              },
-            ],
-          },
-          {
-            title: 'Проект туралы',
-            items: [
-              {
-                label: 'Жалпы ақпарат',
-                to: '/about',
-              },
-              {
-                label: 'Проект жетекшісі',
-                to: '/creator',
-              },
-              {
-                label: 'Барлық авторлар',
-                href: '/all-authors',
+                label: 'Негізгі бет',
+                to: '/',
               },
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} Фарадей, Тараз`,
+        copyright: `© ${new Date().getFullYear()} Re-productive. Барлық құқықтар қорғалған.`,
       },
       prism: {
         theme: prismThemes.github,
