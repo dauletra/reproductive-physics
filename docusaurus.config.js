@@ -35,8 +35,8 @@ const config = {
   // useful metadata like html lang. For example, if your site is Chinese, you
   // may want to replace "en" with "zh-Hans".
   i18n: {
-    defaultLocale: 'kk',
-    locales: ['kk'],
+    defaultLocale: 'ru',
+    locales: ['ru'],
   },
 
   themes: [
@@ -44,11 +44,12 @@ const config = {
         '@easyops-cn/docusaurus-search-local',
         {
           hashed: true,
-          language: ['en'],
+          language: ['ru'],
           indexDocs: true,
           indexBlog: false,
           indexPages: false,
           docsRouteBasePath: '/docs',
+          searchBarPosition: 'right',
         }
       ]
   ],
@@ -113,6 +114,12 @@ const config = {
             sidebarId: 'methodologySidebar',
             position: 'left',
             label: 'Әдістеме',
+          },
+          {
+            type: 'docSidebar',
+            sidebarId: 'physicsSidebar',
+            position: 'left',
+            label: 'Оқулық'
           },
           {
             to: 'https://instagram.com/daulet.fa',
